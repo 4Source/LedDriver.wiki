@@ -84,3 +84,8 @@ Here are the Instructions how the LEDs should be changed.
 Set the color value of the LED whats next in the Line. Depends on the [LCT](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#led-color-type-lct) how the values get interpreted and how many are expected to find. If less values received then expected the values get read in and the last missing ones will be published with _Default_ 0. 
 
 ***
+
+#### Set Color Line (SCL)
+**SCL** _red (uint8_t)_ _green (uint8_t)_ _blue (uint8_t)_ _from (uint16_t)_ _to (uint16_t)_
+
+Set the color value of the LEDs _from_ _to_. Depends on the [LCT](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#led-color-type-lct) how the values get interpreted and how many are expected to find. If less values received then expected the values get read in and the last missing ones will be published with _Default_ 0. At _from_ 0 means that the line starts at LED[0] (first LED). At _to_ 0 means that all LEDs left get this value.
