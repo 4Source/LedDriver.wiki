@@ -48,6 +48,7 @@ type | name | Desciption
 
 #### Number of LEDs (NOL) 
 **NOL** _number (uint16_t)_ 
+
 Is the number of LEDs this files was created for or is recommended for use.
 
 _Default_ NULL
@@ -56,6 +57,7 @@ _Default_ NULL
 
 #### Highest number of LEDs (HNL) 
 **HNL** _number (uint16_t)_ 
+
 Is the maximum number of LEDs this file is recommended for.
 
 _Default_ NULL
@@ -64,6 +66,7 @@ _Default_ NULL
 
 #### Lowest number of LEDs (LNL) 
 **LNL** _number (uint16_t)_ 
+
 Is the minimum number of LEDs this file is recommended for.
 
 _Default_ NULL
