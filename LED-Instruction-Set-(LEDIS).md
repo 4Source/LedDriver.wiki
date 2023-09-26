@@ -4,7 +4,7 @@ LEDIS is an Set of Defined Instructions to Modify the Color of a LED, a row of L
 ## File Structure
 The file is an Textfile(.txt).
 ### Setup 
-At the Start of the File there can be [Setup Instructions](https://github.com/4Source/LedDriver/wiki/_new#setup-1). They specify how the interpret should act for the file. Also they can be overwritten after the Setup was read in.  
+At the Start of the File there can be [Setup Instructions](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#setup-1). They specify how the interpret should act for the file. Also they can be overwritten after the Setup was read in.  
 ### Instructions
 Then there are the list of Instructions.
 
@@ -29,8 +29,8 @@ Is the mode how the LEDs should be changed.
 mode | name | Description
 -----|------|------------
 0 | static | Displays only one frame. (_Default_)
-1 | loop | **Loops** throw all the frames with [TPT](https://github.com/4Source/LedDriver/wiki/_new#time-per-tick-tpt) or as fast as possible if not set and restart if at the end.
-2 | once | Goes **once** throw all the frames with [TPT](https://github.com/4Source/LedDriver/wiki/_new#time-per-tick-tpt) or as fast as possible if not set.
+1 | loop | **Loops** throw all the frames with [TPT](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#time-per-tick-tpt) or as fast as possible if not set and restart if at the end.
+2 | once | Goes **once** throw all the frames with [TPT](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#time-per-tick-tpt) or as fast as possible if not set.
 
 ***
 
@@ -76,6 +76,6 @@ Here are the Instructions how the LEDs should be changed.
 #### Set Color Value (SCV)
 **SCV** _red (uint8_t)_ _green (uint8_t)_ _blue (uint8_t)_
 
-Set the color value of the LED whats next in the Line. Depends on the [LCT](https://github.com/4Source/LedDriver/wiki/_new#led-color-type-lct) how the values get interpreted and how many are expected to find. If less values received then expected the values get read in and the last missing ones will be published with _Default_ 0. 
+Set the color value of the LED whats next in the Line. Depends on the [LCT](https://github.com/4Source/LedDriver/wiki/LED-Instruction-Set-(LEDIS)#led-color-type-lct) how the values get interpreted and how many are expected to find. If less values received then expected the values get read in and the last missing ones will be published with _Default_ 0. 
 
 ***
