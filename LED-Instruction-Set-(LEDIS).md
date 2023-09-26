@@ -17,7 +17,9 @@ All the Setup Instructions are **optional** if they are not set the default beha
 #### Time per Tick (TPT)
 **TPT** _time (uint32_t)_
 
-Is the time how long a tick should lasts in ms. If the processor isn't fast enough the speed of the processor clamps the speed. _Default_ 0 The changes get applied as fast the processor can.
+Is the time how long a tick should lasts in ms. If the processor isn't fast enough the speed of the processor clamps the speed. If _time_ is 0 the changes get applied as fast the processor can.
+
+_Default_ 0 
 
 ***
 
